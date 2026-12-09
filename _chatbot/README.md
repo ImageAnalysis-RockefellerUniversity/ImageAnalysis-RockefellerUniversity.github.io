@@ -107,7 +107,7 @@ If logging fails (wrong token, Google unavailable), the chat keeps working and R
 | `ANTHROPIC_API_KEY` | — | required |
 | `KNOWLEDGE_PATH` | `backend/knowledge/knowledge.json` | bundle built by `ingest.py` |
 | `ALLOWED_ORIGINS` | the site plus `localhost:4200` and `localhost:8000` | comma-separated CORS origins |
-| `CLAUDE_MODEL` | `claude-sonnet-5-5` | |
+| `CLAUDE_MODEL` | `claude-haiku-5-5` | e.g. `claude-sonnet-5-5` for a stronger, ~20x pricier model |
 | `RATE_LIMIT` | `30` | questions per visitor IP per 10 minutes |
 | `LOG_WEBHOOK_URL` | — | optional: Apps Script web-app URL for the activity log |
 | `LOG_TOKEN` | — | shared secret for the activity log (same value as in the Apps Script) |
